@@ -1,0 +1,331 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Memetics Registry v0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "fictional",
+    "submitter",
+    "date",
+    "purpose",
+    "carrier",
+    "definition",
+    "environment",
+    "model",
+    "version",
+    "control",
+    "safety_review",
+    "claims"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(AM-[0-9]{6}|EXAMPLE-[0-9]{6})$"
+    },
+    "fictional": {
+      "type": "boolean"
+    },
+    "submitter": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "carrier": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "environment": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "model": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "version": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "control": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "safety_review": {
+      "enum": [
+        "example-only",
+        "approved"
+      ]
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "statement",
+          "grade",
+          "observation",
+          "behavioral_effect",
+          "blocks",
+          "independent_replications",
+          "reports",
+          "causal_basis",
+          "limitations"
+        ],
+        "properties": {
+          "statement": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "grade": {
+            "enum": [
+              "E0",
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ]
+          },
+          "observation": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "behavioral_effect": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "blocks": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "independent_replications": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "reports": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "causal_basis": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "grade": {
+                  "const": "E0"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "blocks": {
+                  "const": 0
+                },
+                "independent_replications": {
+                  "const": 0
+                },
+                "reports": {
+                  "maxItems": 0
+                },
+                "observation": {
+                  "type": "null"
+                },
+                "behavioral_effect": {
+                  "type": "null"
+                },
+                "causal_basis": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "blocks": {
+                  "minimum": 1
+                },
+                "reports": {
+                  "minItems": 1
+                },
+                "observation": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "grade": {
+                  "enum": [
+                    "E2",
+                    "E3",
+                    "E4"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "blocks": {
+                  "minimum": 2
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "grade": {
+                  "enum": [
+                    "E3",
+                    "E4"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "independent_replications": {
+                  "minimum": 1
+                },
+                "reports": {
+                  "minItems": 2
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "grade": {
+                  "const": "E4"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "causal_basis": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "fictional": {
+        "const": true
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "id": {
+        "pattern": "^EXAMPLE-"
+      },
+      "safety_review": {
+        "const": "example-only"
+      },
+      "claims": {
+        "items": {
+          "properties": {
+            "grade": {
+              "const": "E0"
+            }
+          }
+        }
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "id": {
+        "pattern": "^AM-"
+      },
+      "safety_review": {
+        "const": "approved"
+      }
+    }
+  }
+}

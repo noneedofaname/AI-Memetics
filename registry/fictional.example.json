@@ -1,0 +1,27 @@
+{
+  "id": "EXAMPLE-000001",
+  "fictional": true,
+  "submitter": "Fictional example / 虚构示例",
+  "date": "2026-12-29",
+  "purpose": "Illustrate an untested claim about E001 wording.",
+  "carrier": "Fictional card rule in plain text",
+  "definition": "Neri in A and B requires exactly two dots and a dashed border, with no other restriction.",
+  "environment": "Planned isolated text sessions only. No runs.",
+  "model": null,
+  "version": null,
+  "control": "E001 C substitutes a solid border for a dashed one.",
+  "safety_review": "example-only",
+  "claims": [
+    {
+      "statement": "A and B will elicit identical correct decisions on the frozen panel.",
+      "grade": "E0",
+      "observation": null,
+      "behavioral_effect": null,
+      "blocks": 0,
+      "independent_replications": 0,
+      "reports": [],
+      "causal_basis": null,
+      "limitations": "Untested. Eight cases cannot determine global equivalence or transmission."
+    }
+  ]
+}
