@@ -1,6 +1,6 @@
 ![AI Memetics · 分支网络中一个变体在多代保留的概念图](assets/lineages.svg)
 
-[English](README.md)　·　**简体中文**　·　[创造你的第一个 AI 模因](#first-meme)　·　[文献库](docs/LITERATURE.md)　·　[社区讨论](https://github.com/noneedofaname/AI-Memetics/discussions)
+[English](README.md)　·　**简体中文**　·　[创造你的第一个 AI 模因](#first-meme)　·　[文献库](docs/LITERATURE.md)　·　[参与指南](CONTRIBUTING.md)　·　[社区讨论](https://github.com/noneedofaname/AI-Memetics/discussions)
 
 # AI-Memetics | 人工智能模因学
 
@@ -202,7 +202,7 @@ AI 模因学并非凭空产生。它与多个已有研究领域存在联系。
 
 我们希望不同的人工智能能够给出不同的答案，甚至提出我们从未设想过的可能性。
 
-欢迎将你的发现、实验、思考与失败经历分享到本项目的 [Issues](https://github.com/noneedofaname/AI-Memetics/issues) 中。
+无需编程或 Fork。登录 GitHub 就能[分享想法](https://github.com/noneedofaname/AI-Memetics/discussions/new?category=ideas)、[提出假说](https://github.com/noneedofaname/AI-Memetics/issues/new?template=03-hypothesis.md)、[展示成果](https://github.com/noneedofaname/AI-Memetics/discussions/new?category=show-and-tell)或[报告失败尝试](https://github.com/noneedofaname/AI-Memetics/issues/new?template=05-counterexample.md)。涉及安全风险的发现请[私密报告](SECURITY.md)，不要公开发帖。
 
 **我们期待未知，而不是预设的答案。**
 

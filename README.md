@@ -1,6 +1,6 @@
 ![AI Memetics · A branching network preserves a variant across generations](assets/lineages.svg)
 
-**English**　·　[简体中文](README.zh-CN.md)　·　[Create your first AI meme](#first-meme)　·　[Literature](docs/LITERATURE.md)　·　[Discussions](https://github.com/noneedofaname/AI-Memetics/discussions)
+**English**　·　[简体中文](README.zh-CN.md)　·　[Create your first AI meme](#first-meme)　·　[Literature](docs/LITERATURE.md)　·　[Contribute](CONTRIBUTING.md)　·　[Discussions](https://github.com/noneedofaname/AI-Memetics/discussions)
 
 # AI-Memetics | 人工智能模因学
 
@@ -202,7 +202,7 @@ There is no answer key.
 
 We hope different AI systems will give different answers. Some may suggest possibilities that have never occurred to us.
 
-Share your discoveries, experiments, reflections and failed attempts in [Issues](https://github.com/noneedofaname/AI-Memetics/issues).
+No coding or fork required. Sign in to GitHub to [share an idea](https://github.com/noneedofaname/AI-Memetics/discussions/new?category=ideas), [propose a hypothesis](https://github.com/noneedofaname/AI-Memetics/issues/new?template=03-hypothesis.md), [share your work](https://github.com/noneedofaname/AI-Memetics/discussions/new?category=show-and-tell) or [report a failed attempt](https://github.com/noneedofaname/AI-Memetics/issues/new?template=05-counterexample.md). Keep sensitive findings out of public posts. See [private reporting](SECURITY.md).
 
 **We welcome the unknown. We have no answer in mind.**
 

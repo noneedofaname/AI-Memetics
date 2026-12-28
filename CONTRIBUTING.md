@@ -1,6 +1,20 @@
 # Ways to contribute / 参与指南
 
-English and Simplified Chinese are both welcome. Pick one small question from [the list](docs/OPEN_QUESTIONS.md). No programming is needed to report an observation. Read [conduct](CODE_OF_CONDUCT.md) and [safety](SECURITY.md) first.
+English and Simplified Chinese are welcome. Sign in to GitHub and choose a link below. No coding, fork or collaborator invitation is needed to post. Read [conduct](CODE_OF_CONDUCT.md) and [safety](SECURITY.md) first.
+
+中英文均可。登录 GitHub，选择下方入口即可发帖，无需编程、Fork 或协作者邀请。请先读[行为准则](CODE_OF_CONDUCT.md)与[安全说明](SECURITY.md)。
+
+| What you have / 想提交什么 | Where to post / 入口 |
+|---|---|
+| An early idea or a question / 初步想法或疑问 | [Ideas](https://github.com/noneedofaname/AI-Memetics/discussions/new?category=ideas) · [Reply to an existing question / 回复现有问题](https://github.com/noneedofaname/AI-Memetics/issues/1) |
+| A theory or study design / 理论或研究设计 | [Hypothesis / 假说](https://github.com/noneedofaname/AI-Memetics/issues/new?template=03-hypothesis.md) · [Proposal / 提案](https://github.com/noneedofaname/AI-Memetics/issues/new?template=04-proposal.md) |
+| Results / 研究成果 | [Show and tell / 展示成果](https://github.com/noneedofaname/AI-Memetics/discussions/new?category=show-and-tell) · [E001 report / 实验报告](https://github.com/noneedofaname/AI-Memetics/issues/new?template=01-observation.md) |
+| A replication or failed test / 复现或失败实验 | [Replication / 复现](https://github.com/noneedofaname/AI-Memetics/issues/new?template=02-replication.md) · [Counterexample / 反例](https://github.com/noneedofaname/AI-Memetics/issues/new?template=05-counterexample.md) |
+| A paper or measurement question / 文献或方法问题 | [Literature / 文献](https://github.com/noneedofaname/AI-Memetics/issues/new?template=06-literature.md) · [Methods / 方法](https://github.com/noneedofaname/AI-Memetics/issues/new?template=07-methods.md) |
+
+For a first post, give it a title and describe what you noticed, what you think explains it and what evidence might change your mind. Choose **Start discussion** or **Create**. Public posts should contain only material you may share. [Report vulnerabilities privately](https://github.com/noneedofaname/AI-Memetics/security/advisories/new).
+
+第一次发帖可以写个标题，再说说你观察到了什么、可能的解释，以及什么证据会让你改变看法。点击 **Start discussion** 或 **Create** 提交。公开帖子只放有权分享、已脱敏的内容。[安全漏洞请私密报告](https://github.com/noneedofaname/AI-Memetics/security/advisories/new)。
 
 | Role / 参与方式 | First contribution / 第一次贡献 |
 |---|---|
@@ -10,16 +24,16 @@ English and Simplified Chinese are both welcome. Pick one small question from [t
 
 ### Where work goes / 提交位置
 
-- Use **Issues → New issue** for observations, replications, hypotheses, proposals, counterexamples, literature and methods. One claim per thread. Cite the version. If a template is unavailable, copy its headings from [the templates](.github/ISSUE_TEMPLATE/).
-- Use **Discussions**, when enabled, for open questions before a decision is needed. Otherwise choose the Methods Issue. Summarize any decision in a linked Issue.
-- For a change, fork the repository, create a branch and open a **Pull Request** against main. Keep bilingual content aligned. Include before/after reasoning, source links and checks. Follow the [reports](reports/README.md) and [registry](registry/README.md) rules. Only reviewers allocate IDs.
+- Use [Issues → New issue](https://github.com/noneedofaname/AI-Memetics/issues/new/choose) for observations, replications, hypotheses, proposals, counterexamples, literature and methods. One claim per thread. Cite the version. If a template is unavailable, copy its headings from [the templates](https://github.com/noneedofaname/AI-Memetics/tree/main/.github/ISSUE_TEMPLATE).
+- Use [Discussions](https://github.com/noneedofaname/AI-Memetics/discussions) for open questions. Summarize any decision in a linked Issue.
+- To change files, [fork the repository](https://github.com/noneedofaname/AI-Memetics/fork), commit to a new branch in your fork and open [Compare](https://github.com/noneedofaname/AI-Memetics/compare). Choose **compare across forks**, set the base to `noneedofaname/AI-Memetics:main` and the head to your fork’s branch. Check the diff, select **Create pull request** and fill out the review checklist. Keep bilingual content aligned. Include before/after reasoning, source links and checks. Follow the [reports](reports/README.md) and [registry](registry/README.md) rules. Only reviewers allocate IDs.
 - A maintainer checks safety and permission first, then reproducibility, alternative explanations and language parity. Record reasons for accepting, requesting revision or declining. Disclose conflicts. A disputed result can stay documented with a linked critique. Do not silently replace an earlier observation.
 
 ### 具体流程
 
-- 中英文均可。先读[行为准则](CODE_OF_CONDUCT.md)与[安全说明](SECURITY.md)。从[开放问题](docs/OPEN_QUESTIONS.md)挑一个，用 Issues 提交观察、复现、假设、提案、反例、文献或方法。每帖一个主张，注明版本。模板不可用时可复制[对应标题](.github/ISSUE_TEMPLATE/)。
-- Discussions 开启后可用来探索尚未定型的问题。未开启时用方法类 Issue。形成决定后在关联议题概述。
-- 修改文件时先分叉建分支，再向 main 提 PR。同步双语内容，附理由、来源和检查结果。按[报告](reports/README.md)及[登记](registry/README.md)规范整理，编号交由审查者分配。
+- 中英文均可。先读[行为准则](CODE_OF_CONDUCT.md)与[安全说明](SECURITY.md)。从[开放问题](docs/OPEN_QUESTIONS.md)挑一个，用 Issues 提交观察、复现、假设、提案、反例、文献或方法。每帖一个主张，注明版本。模板不可用时可复制[对应标题](https://github.com/noneedofaname/AI-Memetics/tree/main/.github/ISSUE_TEMPLATE)。
+- 尚未定型的问题可在[讨论区](https://github.com/noneedofaname/AI-Memetics/discussions)交流。形成决定后在关联议题概述。
+- 修改文件时先 [Fork](https://github.com/noneedofaname/AI-Memetics/fork)，在自己仓库的新分支提交更改。打开[比较页](https://github.com/noneedofaname/AI-Memetics/compare)，选择 **compare across forks**，将 base 设为 `noneedofaname/AI-Memetics:main`，head 设为自己仓库的新分支。核对差异，点击 **Create pull request** 并填写审查表。同步双语内容，附理由、来源和检查结果。按[报告](reports/README.md)及[登记](registry/README.md)规范整理，编号交由审查者分配。
 - 维护者先查安全与权利，再查可复现性、替代解释和双语一致性。接受、退修或拒绝都要记录理由。披露利益冲突。有争议的结果可与批评并存，不静默覆盖旧观察。
 
 ### Credit and reuse / 署名与许可
