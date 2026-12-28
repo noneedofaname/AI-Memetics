@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">AI Memetics</title>
+<desc id="desc">An illustrative branching diagram. A gold variant appears and recurs in a network of teal nodes. No empirical data.</desc>
+<rect width="1200" height="280" rx="18" fill="#0c222c"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="54" y="69" fill="#7ae1cf" font-size="19" letter-spacing="4">OPEN RESEARCH INITIATIVE</text>
+<text x="49" y="161" font-size="75" font-weight="bold" letter-spacing="-3" fill="#f5f8f4">AI Memetics</text>
+<path stroke="#ffbc79" stroke-width="3" d="M55 214h40"/>
+<text x="113" y="221" fill="#c7dadf" font-size="21" letter-spacing="2.4">GENESIS  /  v0.1.0</text>
+</g>
+<g stroke-width="2.3" fill="none">
+<path d="M690 140 C742 140 753 92 805 92" stroke="#478580"/>
+<path d="M690 140 C742 140 753 188 805 188" stroke="#478580"/>
+<path d="M805 92 C857 92 868 66 920 66" stroke="#478580"/>
+<path d="M805 92 C857 92 868 140 920 140" stroke="#478580"/>
+<path d="M805 188 C857 188 868 140 920 140" stroke="#478580"/>
+<path d="M805 188 C857 188 868 214 920 214" stroke="#478580"/>
+<path d="M920 66 C972 66 983 45 1035 45" stroke="#478580"/>
+<path d="M920 66 C972 66 983 111 1035 111" stroke="#478580"/>
+<path d="M920 140 C972 140 983 111 1035 111" stroke="#ffbc79"/>
+<path d="M920 140 C972 140 983 170 1035 170" stroke="#478580"/>
+<path d="M920 214 C972 214 983 170 1035 170" stroke="#478580"/>
+<path d="M920 214 C972 214 983 235 1035 235" stroke="#478580"/>
+<path d="M1035 45 C1087 45 1098 46 1150 46" stroke="#478580"/>
+<path d="M1035 45 C1087 45 1098 94 1150 94" stroke="#478580"/>
+<path d="M1035 111 C1087 111 1098 94 1150 94" stroke="#ffbc79"/>
+<path d="M1035 111 C1087 111 1098 142 1150 142" stroke="#478580"/>
+<path d="M1035 170 C1087 170 1098 142 1150 142" stroke="#478580"/>
+<path d="M1035 170 C1087 170 1098 190 1150 190" stroke="#478580"/>
+<path d="M1035 235 C1087 235 1098 190 1150 190" stroke="#478580"/>
+<path d="M1035 235 C1087 235 1098 238 1150 238" stroke="#478580"/>
+</g><g stroke-width="2" fill="#0c222c">
+<circle cx="690" cy="140" r="17" stroke="#7ae1cf"/><path d="M683 140l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="805" cy="92" r="17" stroke="#7ae1cf"/><path d="M798 92l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="805" cy="188" r="17" stroke="#7ae1cf"/><path d="M798 188l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="920" cy="66" r="17" stroke="#7ae1cf"/><path d="M913 66l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="920" cy="140" r="17" stroke="#ffbc79"/><path d="M913 140l7 -7 7 7 -7 7Z" fill="#ffbc79" stroke="none"/>
+<circle cx="920" cy="214" r="17" stroke="#7ae1cf"/><path d="M913 214l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="1035" cy="45" r="17" stroke="#7ae1cf"/><path d="M1028 45l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="1035" cy="111" r="17" stroke="#ffbc79"/><path d="M1028 111l7 -7 7 7 -7 7Z" fill="#ffbc79" stroke="none"/>
+<circle cx="1035" cy="170" r="17" stroke="#7ae1cf"/><path d="M1028 170l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="1035" cy="235" r="17" stroke="#7ae1cf"/><path d="M1028 235l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="1150" cy="46" r="17" stroke="#7ae1cf"/><path d="M1143 46l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="1150" cy="94" r="17" stroke="#ffbc79"/><path d="M1143 94l7 -7 7 7 -7 7Z" fill="#ffbc79" stroke="none"/>
+<circle cx="1150" cy="142" r="17" stroke="#7ae1cf"/><path d="M1143 142l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="1150" cy="190" r="17" stroke="#7ae1cf"/><path d="M1143 190l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+<circle cx="1150" cy="238" r="17" stroke="#7ae1cf"/><path d="M1143 238l7 -7 7 7 -7 7Z" fill="#7ae1cf" stroke="none"/>
+</g></svg>
