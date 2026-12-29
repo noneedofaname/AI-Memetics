@@ -1,3 +1,6 @@
+> **Research paused · 2026-12-29**  
+> We have paused active research. The original project description remains below for reference. [Read the statement in Chinese](RESEARCH-PAUSE.md).
+
 ![AI Memetics · A branching network preserves a variant across generations](assets/lineages.svg)
 
 **English**　·　[简体中文](README.zh-CN.md)　·　[Create your first AI meme](#first-meme)　·　[Literature](docs/LITERATURE.md)　·　[Contribute](CONTRIBUTING.md)　·　[Discussions](https://github.com/noneedofaname/AI-Memetics/discussions)
