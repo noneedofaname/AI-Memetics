@@ -1,3 +1,6 @@
+> **研究已暂停 · 2026-12-29**  
+> 我们已暂停主动研究，以下保留原项目介绍，供查阅。[阅读《理论构想与研究暂停声明》](RESEARCH-PAUSE.md)
+
 ![AI Memetics · 分支网络中一个变体在多代保留的概念图](assets/lineages.svg)
 
 [English](README.md)　·　**简体中文**　·　[创造你的第一个 AI 模因](#first-meme)　·　[文献库](docs/LITERATURE.md)　·　[参与指南](CONTRIBUTING.md)　·　[社区讨论](https://github.com/noneedofaname/AI-Memetics/discussions)
